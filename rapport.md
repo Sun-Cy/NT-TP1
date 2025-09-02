@@ -51,11 +51,11 @@
 
 | Ressource              | Estimé $/mois | Commentaire |
 |-------------------------|---------------|-------------|
-| Compute (VM)           | __ $         | Taille SKU |
-| Stockage disque OS     | __ $         | Standard/Premium HDD/SSD |
-| IP publique            | __ $         | Statique |
-| Réseau sortant         | __ $         | Dépend du trafic |
-| **Total estimé**       | __ $         |             |
+| Compute (VM)           | 0.22 $         | Taille SKU |
+| Stockage disque OS     | 0.10 $         | Standard/Premium HDD/SSD |
+| IP publique            | 0.13 $         | Statique |
+| Réseau sortant         | 0.01 $         | Dépend du trafic |
+| **Total estimé**       | 5.64 $         |             |
 
 
 ## Avis critique
